@@ -269,7 +269,7 @@ fun GameplayScreen(
                     onHotspotTapped(id)
                 },
                 modifier = Modifier
-                    .heightIn(max = 250.dp)
+                    .heightIn(max = 220.dp)
                     .testTag("puzzle_canvas")
             )
 
@@ -463,7 +463,7 @@ private fun ChoiceTile(
         Row(
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.Center,
-            modifier = Modifier.padding(horizontal = 12.dp, vertical = 14.dp)
+            modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp)
         ) {
             if (levelId == 8) {
                 Canvas(modifier = Modifier.size(40.dp)) {
