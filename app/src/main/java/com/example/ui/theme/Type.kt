@@ -1,6 +1,7 @@
 package com.example.ui.theme
 
 import com.example.core.model.AppLanguage
+import com.example.R
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.Font
