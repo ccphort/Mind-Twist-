@@ -1,5 +1,6 @@
 package com.example.ui.theme
 
+import com.example.core.model.AppLanguage
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.Font
@@ -19,7 +20,7 @@ val VazirmatnFontFamily = FontFamily(
     Font(R.font.vazirmatn, FontWeight.Bold)
 )
 
-fun mindTwistTypography(): Typography {
+fun mindTwistTypography(language: AppLanguage): Typography {
     val base = Typography()
     fun TextStyle.withVazirmatn() = copy(fontFamily = VazirmatnFontFamily)
 
