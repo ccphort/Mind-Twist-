@@ -1,0 +1,6 @@
+{
+  "name": "Mind Twist",
+  "description": "Mind Twist is a friendly, colorful Persian-first 2D casual puzzle and visual brain teaser game by Mohammad Ghasemi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
