@@ -21,6 +21,7 @@ import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.layout.weight
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -208,7 +209,7 @@ fun GameplayScreen(
                 }
             }
 
-            Spacer(modifier = Modifier.height(12.dp))
+            Spacer(modifier = Modifier.height(6.dp))
 
             // Question Card
             Surface(
@@ -220,7 +221,7 @@ fun GameplayScreen(
             ) {
                 Column(
                     verticalArrangement = Arrangement.spacedBy(6.dp),
-                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 14.dp)
+                    modifier = Modifier.padding(horizontal = 14.dp, vertical = 9.dp)
                 ) {
                     Row(
                         verticalAlignment = Alignment.CenterVertically,
@@ -255,7 +256,7 @@ fun GameplayScreen(
                 }
             }
 
-            Spacer(modifier = Modifier.height(12.dp))
+            Spacer(modifier = Modifier.height(6.dp))
 
             // 2D Illustrated Puzzle Scene
             PuzzleIllustrationCanvas(
@@ -269,11 +270,12 @@ fun GameplayScreen(
                     onHotspotTapped(id)
                 },
                 modifier = Modifier
-                    .heightIn(max = 220.dp)
+                    .weight(1f, fill = true)
+                    .heightIn(max = 260.dp)
                     .testTag("puzzle_canvas")
             )
 
-            Spacer(modifier = Modifier.height(10.dp))
+            Spacer(modifier = Modifier.height(6.dp))
 
             // Gentle Wrong Feedback Banner
             AnimatedVisibility(
